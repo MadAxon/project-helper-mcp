@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "project-helper": {
+      "command": "python",
+      "args": [
+        "C:/Users/rusgo/.gemini/antigravity/scratch/project-helper-mcp/server.py",
+        "--root",
+        "C:/path/to/your/kotlin-or-java-project"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
