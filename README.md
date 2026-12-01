@@ -1,6 +1,6 @@
 # project-helper MCP Server
 
-Простой read-only MCP-сервер на базе `mcp.server.mcpserver.MCPServer` для поиска и чтения кода в Kotlin и Java проектах. Оптимизирован для работы с локальной моделью `qwen2.5-coder:7b-instruct` (компактный структурированный JSON-вывод и постраничное чтение файлов).
+Простой read-only MCP-сервер на базе `mcp.server.mcpserver.MCPServer` для поиска и чтения кода в Kotlin и Java проектах. 
 
 ## Как включить (4 шага)
 
